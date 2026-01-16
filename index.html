@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Fitness & Calorie Tracker</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <h2>Fitness & Calorie Tracker</h2>
+
+    <input id="goalInput" type="number" placeholder="Daily Calorie Goal (e.g. 2000)">
+    <input id="food" placeholder="Food Item (e.g. Banana)">
+    <input id="calorie" type="number" placeholder="Calories">
+    <input id="protein" type="number" placeholder="Protein (g)">
+    <input id="carbs" type="number" placeholder="Carbs (g)">
+    <input id="fat" type="number" placeholder="Fat (g)">
+
+    <button onclick="addItem()">Add Item</button>
+
+    <h3>Today's Intake</h3>
+    <ul id="list"></ul>
+
+    <div class="summary">
+        Calories: <span id="totalCal">0</span> Kcal<br>
+        Protein: <span id="totalProtein">0</span> g<br>
+        Carbs: <span id="totalCarbs">0</span> g<br>
+        Fat: <span id="totalFat">0</span> g<br><br>
+        Goal: <span id="goalDisplay">0</span> Kcal<br>
+        Remaining: <span id="remaining">0</span> Kcal
+
+        <div class="progress-container">
+            <div class="progress-bar" id="progressBar"></div>
+            <div class="percent-text" id="percentText">0%</div>
+        </div>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
